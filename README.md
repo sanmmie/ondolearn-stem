@@ -37,3 +37,41 @@ Proposal and pilot planning stage.
 White-labelling, curriculum alignment, and Smart School Center pilot under discussion with the Ministry.
 
 ## Repository Structure
+
+├── docs/                 # Proposal, pilot plan, curriculum notes
+
+├── public/               # Static assets (when deployed)
+
+├── src/                  # Application source (to be populated)
+
+└── README.md
+
+
+## Repository Structure
+
+
+## Getting Started
+
+> Codebase and deployment instructions will be added after pilot approval and technical setup.
+
+## Alignment with Ministry Goals
+
+| Priority                        | Contribution                                      |
+|--------------------------------|---------------------------------------------------|
+| AI / Coding / Robotics         | Direct conversational practice in core topics     |
+| Teacher capacity               | Classroom multiplier tool                         |
+| Equity of access               | On-demand tutoring beyond school hours            |
+| Digital literacy & innovation  | Builds computational thinking and problem-solving |
+| Data-informed management       | Usage insights on common learning gaps            |
+
+## Prepared by
+
+**First Vitoson Technologies Int’l Ltd.**
+
+## License
+
+To be determined with the Ministry of Education, Science and Technology, Ondo State.
+
+---
+
+For pilot discussions or technical questions, contact the repository maintainer.
