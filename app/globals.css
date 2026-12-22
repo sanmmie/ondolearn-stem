@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- CSS Custom Properties for Theming ---------- */
+:root {
+  /* Dark mode (default) */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #11111a;
+  --bg-tertiary: #1a1a28;
+  --bg-surface: #14141f;
+  --text-primary: #e8e8ed;
+  --text-secondary: #a0a0b0;
+  --text-muted: #6a6a7a;
+  --accent: #6ee7b7;
+  --accent-dim: #5ad3a0;
+  --border: #2a2a3a;
+  --border-hover: #3a3a4a;
+  --card-bg: rgba(20, 20, 31, 0.6);
+  --card-border: #2a2a3a;
+  --input-bg: #1a1a28;
+  --scrollbar-thumb: #2a2a3a;
+  --scrollbar-thumb-hover: #4a4a5a;
+  --guest-banner-bg: rgba(59, 130, 246, 0.05);
+  --guest-banner-border: rgba(59, 130, 246, 0.3);
+  --guest-banner-text: #93c5fd;
+  --guest-banner-icon: #60a5fa;
+  --header-bg: rgba(20, 20, 31, 0.5);
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Light mode */
+html.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-surface: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --accent: #059669;
+  --accent-dim: #047857;
+  --border: #e2e8f0;
+  --border-hover: #cbd5e1;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --card-border: #e2e8f0;
+  --input-bg: #f1f5f9;
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-thumb-hover: #94a3b8;
+  --guest-banner-bg: rgba(59, 130, 246, 0.1);
+  --guest-banner-border: rgba(59, 130, 246, 0.4);
+  --guest-banner-text: #2563eb;
+  --guest-banner-icon: #3b82f6;
+  --header-bg: rgba(255, 255, 255, 0.8);
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- Motion sensitivity ----------
+   Respect OS-level motion preferences. All animations in the app gate on
+   this media query so motion-sensitive users get a still experience
+   (WCAG 2.1.33 / 2.2.2). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Viewport shell ----------
+   The previous `body { display:flex; align-items:center; justify-content:center }`
+   centered the app vertically but gave the flex container no explicit height,
+   so `h-full` children (the transcript panel) could not fill the viewport.
+   On desktop this left dead vertical space; on mobile the transcript
+   collapsed. Now the body is a full-height grid so the app fills the screen. */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ---------- Focus visibility ----------
+   The default browser outline is disabled across the codebase
+   (`outline-none` on inputs/buttons). Replace it with a visible focus ring so
+   keyboard users can navigate. NOTE: prefers-high-contrast is Chromium-only —
+   Firefox and Safari do not support it, so the fallback below uses the
+   forced-colors media query (supported in all modern browsers) instead. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-high-contrast), (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 0;
+  }
+}
+
+/* ---------- Scrollbar ---------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* ---------- DeltaOS Core logo glow ----------
+   FIXED: the previous values hardcoded Tailwind blue-500 (rgba(59,130,246)),
+   which clashed with the mint-green terminal accent (#6ee7b7). The glow now
+   uses the terminal accent so the logo reads as part of the UI. */
+.delta-glow {
+  filter: drop-shadow(0 0 6px rgba(110, 231, 183, 0.55));
+}
+
+.delta-glow-strong {
+  filter: drop-shadow(0 0 14px rgba(110, 231, 183, 0.8));
+}
+
+/* ---------- Component layer ----------
+   Reusable card/surface primitives so components don't drift. */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+}
+
+.card-elevated {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px var(--shadow), 0 4px 6px -2px var(--shadow);
+}
+
+.panel-title {
+  @apply font-mono text-xs uppercase tracking-widest;
+  color: var(--text-muted);
+}
+
+/* ---------- Skip link ----------
+   A skip-to-content link for keyboard users; visually hidden until focused
+   (WCAG 2.4.1 / 2.4.3). */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--accent);
+  color: var(--bg-primary);
+  font-weight: 700;
+  border-radius: 0 0 8px 0;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- Skeleton ----------
+   A reusable loading skeleton for the chat list and transcript panel. */
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-tertiary) 0%, var(--bg-surface) 50%, var(--bg-tertiary) 100%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+  border-radius: 6px;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* ---------- Visually hidden ----------
+   Hide from screen readers AND display (for decorative content). */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Animations ----------
+   Slide up/down for modals and banners */
+.animate-slide-up {
+  animation: slide-up 0.2s ease-out;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.2s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Fade in ----------
+   For settings panel and other overlays */
+.animate-fade-in {
+  animation: fade-in 0.15s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Toast / status region ----------
+   A polite live region for non-visual status updates. */
+.status-live {
+  role: status;
+  aria-live: polite;
+}
+
+/* ---------- Terminal color utilities (for Tailwind) ---------- */
+:root {
+  --terminal-bg: var(--bg-primary);
+  --terminal-surface: var(--bg-surface);
+  --terminal-text: var(--text-primary);
+  --terminal-muted: var(--text-muted);
+  --terminal-accent: var(--accent);
+  --terminal-accentDim: var(--accent-dim);
+  --terminal-border: var(--border);
+  --delta-blue-500: #3b82f6;
+  --delta-blue-400: #60a5fa;
+  --delta-blue-300: #93c5fd;
+  --delta-blue-500-10: rgba(59, 130, 246, 0.1);
+  --delta-blue-500-20: rgba(59, 130, 246, 0.2);
+  --delta-blue-500-30: rgba(59, 130, 246, 0.3);
+  --delta-blue-500-40: rgba(59, 130, 246, 0.4);
+  --delta-blue-500-5: rgba(59, 130, 246, 0.05);
+  --delta-blue-500-15: rgba(59, 130, 246, 0.15);
+  --delta-blue-500-50: rgba(59, 130, 246, 0.5);
+  --delta-blue-500-80: rgba(59, 130, 246, 0.8);
+  --red-500: #ef4444;
+  --red-500-10: rgba(239, 68, 68, 0.1);
+  --red-500-20: rgba(239, 68, 68, 0.2);
+  --red-500-30: rgba(239, 68, 68, 0.3);
+  --red-500-40: rgba(239, 68, 68, 0.4);
+  --red-500-50: rgba(239, 68, 68, 0.5);
+  --red-500-60: rgba(239, 68, 68, 0.6);
+  --emerald-500: #10b981;
+  --emerald-500-10: rgba(16, 185, 129, 0.1);
+  --emerald-500-20: rgba(16, 185, 129, 0.2);
+  --amber-500: #f59e0b;
+  --amber-500-10: rgba(245, 158, 11, 0.1);
+  --amber-500-20: rgba(245, 158, 11, 0.2);
+  --blue-500: #3b82f6;
+  --blue-500-10: rgba(59, 130, 246, 0.1);
+  --blue-500-20: rgba(59, 130, 246, 0.2);
+  --purple-500: #a855f7;
+  --purple-500-10: rgba(168, 85, 247, 0.1);
+  --purple-500-20: rgba(168, 85, 247, 0.2);
+  --green-500: #22c55e;
+  --green-500-10: rgba(34, 197, 94, 0.1);
+  --green-500-20: rgba(34, 197, 94, 0.2);
+}
