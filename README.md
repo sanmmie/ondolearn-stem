@@ -74,7 +74,7 @@ Codebase and deployment instructions will be added after pilot approval and tech
 
 ## Prepared by
 
-**First Vitoson Technologies Int’l Ltd.**
+**First Vitoson Technologies Int’l Ltd.** Powered by **DeltaOS Core Framework**
 
 ## License
 
