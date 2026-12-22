@@ -716,13 +716,14 @@ button:focus {
 
 .wrappic1 {
   display: block;
-  flex: 0 1 220px;
-  max-width: 220px;
+  flex: 0 1 91px;
+  max-width: 91px;
 }
 
 .wrappic1 img {
   display: block;
-  max-width: 100%;
+  max-width: 91px;
+  max-height: 91px;
   height: auto;
 }
 
