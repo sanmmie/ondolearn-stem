@@ -678,6 +678,23 @@ button:focus {
   opacity: 0.9;
 }
 
+.site-footer {
+  position: absolute;
+  right: 15px;
+  bottom: 12px;
+  left: 15px;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: Poppins-Regular;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
 .how-btn1 {
   background-color: #57b846;
   padding-right: 20px;
