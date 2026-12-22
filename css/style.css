@@ -716,11 +716,14 @@ button:focus {
 
 .wrappic1 {
   display: block;
-  flex-grow: 1;
+  flex: 0 1 220px;
+  max-width: 220px;
 }
 
 .wrappic1 img {
+  display: block;
   max-width: 100%;
+  height: auto;
 }
 
 .how-social {
