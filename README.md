@@ -1,68 +1,76 @@
 # OndoLearn STEM Voice Tutor
 
-Voice-first AI tutor for STEM subjects, built for Ondo State secondary schools.
+Voice-first AI tutor for STEM subjects in Ondo State secondary schools.
 
-White-label adaptation of a production voice tutoring platform for use under the OndoLearn initiative of the Ondo State Ministry of Education, Science and Technology.
+White-label adaptation of a production voice tutoring platform for the OndoLearn initiative of the Ondo State Ministry of Education, Science and Technology.
 
 ## Purpose
 
-Provide students with an always-available, spoken AI tutor that explains difficult STEM concepts clearly and accurately. Designed to support self-paced learning and classroom use, especially in environments with limited specialised teachers.
+Deliver clear, spoken explanations of difficult STEM concepts to support self-paced learning and classroom teaching. Designed for use in the Smart School Center and public secondary schools.
 
-Aligns with Ondo State priorities:
-- Statewide push for AI, Coding, and Robotics via OndoLearn
-- Teacher training programmes in technology and innovation
-- Digital equipment rollout to public secondary schools
-- Goal of becoming a national pacesetter in STEM education
+Supports Ondo State priorities:
+- AI, Coding, and Robotics under OndoLearn
+- Teacher capacity building in technology and innovation
+- Digital equipment deployment to schools
+- Strengthening STEM performance statewide
 
-Pilot target: Smart School Center (teacher-student environment).
+## Curriculum Alignment
+
+Aligned with the current Nigerian Senior Secondary curriculum (NERDC) and Ondo State emphasis on technology-driven education.
+
+### Core & Compulsory (STEM-relevant)
+- General Mathematics
+- Digital Technologies
+
+### Science Subjects
+- Biology
+- Chemistry
+- Physics
+- Agricultural Science
+- Further Mathematics
+- Technical Drawing
+- Geography (physical and quantitative components)
+
+### OndoLearn Priority Areas
+- Coding & Programming
+- Artificial Intelligence
+- Robotics
+
+The tutor supports concept explanation, worked examples, past-question discussion, and step-by-step reasoning across these subjects. Students select subject focus and level (Entry → Advanced).
 
 ## Core Features
 
-- Natural voice interaction (speak questions, receive spoken explanations)
-- Document & image understanding (upload notes, past questions, screenshots, PDFs)
-- Adaptive levels (Entry → Advanced)
-- Focus paths: Mathematics, Python, Web Technologies, Algorithms, Computational Thinking
+- Natural voice interaction
+- Upload of notes, past questions, screenshots, or PDFs for explanation
+- Adaptive difficulty levels
+- Subject-specific pathways covering the full list above
 - Session export for teacher review
-- Guest access + optional authenticated accounts
+- Guest and authenticated access options
 
 ## Target Users
 
-- Secondary school students (independent study and concept mastery)
-- Teachers (demonstration, differentiation, remediation)
+- Secondary school students
+- Teachers (demonstration, remediation, differentiation)
 - Smart School Center facilitators
 
 ## Status
 
 Proposal and pilot planning stage.  
-White-labelling, curriculum alignment, and Smart School Center pilot under discussion with the Ministry.
+White-labelling, subject pathway configuration, and Smart School Center pilot under discussion with the Ministry.
 
 ## Repository Structure
 
-├── docs/                 # Proposal, pilot plan, curriculum notes
-
+```
+/
+├── docs/                 # Proposal, pilot plan, curriculum mapping
 ├── public/               # Static assets (when deployed)
-
 ├── src/                  # Application source (to be populated)
-
 └── README.md
-
-
-## Repository Structure
-
+```
 
 ## Getting Started
 
-> Codebase and deployment instructions will be added after pilot approval and technical setup.
-
-## Alignment with Ministry Goals
-
-| Priority                        | Contribution                                      |
-|--------------------------------|---------------------------------------------------|
-| AI / Coding / Robotics         | Direct conversational practice in core topics     |
-| Teacher capacity               | Classroom multiplier tool                         |
-| Equity of access               | On-demand tutoring beyond school hours            |
-| Digital literacy & innovation  | Builds computational thinking and problem-solving |
-| Data-informed management       | Usage insights on common learning gaps            |
+Codebase and deployment instructions will be added after pilot approval and technical setup.
 
 ## Prepared by
 
@@ -75,3 +83,5 @@ To be determined with the Ministry of Education, Science and Technology, Ondo St
 ---
 
 For pilot discussions or technical questions, contact the repository maintainer.
+
+This version is tighter, more precise, and directly maps to the official NERDC Science subject list while highlighting the AI/Coding/Robotics focus that defines OndoLearn.
