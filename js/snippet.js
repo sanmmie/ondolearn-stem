@@ -32,7 +32,7 @@
 
   /* Countdown. A target date in the past counts to "now + N days" instead,
      the rule countdown100 already used, so the demo never reads 00:00:00. */
-  var COUNTDOWNS = [{"sel":".cd100","kind":"spans","cfg":{"Y":0,"M":0,"D":35,"h":18,"m":0,"s":0}}];
+  var COUNTDOWNS = [{"sel":".cd100","kind":"spans","cfg":{"Y":0,"M":0,"D":14,"h":0,"m":0,"s":0}}];
   var pad = function (n) { return ('0' + n).slice(-2); };
   function left(end) {
     var t = Math.max(0, end - Date.now());
