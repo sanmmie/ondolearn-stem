@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "ondolearn-stem"
+  },
+  "targets": {
+    "ondolearn-stem": {
+      "hosting": {
+        "olsvt": [
+          "olsvt"
+        ]
+      }
+    }
+  }
+}
