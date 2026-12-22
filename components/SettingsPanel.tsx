@@ -90,7 +90,7 @@ export function SettingsPanel({
 
   const handleExportEmail = () => {
     const summary = generateSessionSummary();
-    const subject = encodeURIComponent('Syntax Session Summary');
+    const subject = encodeURIComponent('OndoLearn STEM Session Summary');
     const body = encodeURIComponent(summary);
     const mailtoLink = `mailto:?subject=${subject}&body=${body}`;
     // eslint-disable-next-line react-hooks/immutability
@@ -110,7 +110,7 @@ export function SettingsPanel({
     try {
       const summary = generateSessionSummary();
       // eslint-disable-next-line react-hooks/purity
-      const filename = `syntax-session-${Date.now()}.md`;
+      const filename = `ondolearn-session-${Date.now()}.md`;
       const response = await fetch('/api/gist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -147,7 +147,7 @@ export function SettingsPanel({
 
     const conversation = allMessages.map(m => `**${m.role === 'user' ? 'You' : 'Tutor'}:** ${m.text}`).join('\n\n') || '*No conversation yet*';
 
-    return `# Syntax Session Summary
+    return `# OndoLearn STEM Session Summary
 
 **Date:** ${new Date().toLocaleString()}
 **Level:** ${learningLevel.charAt(0).toUpperCase() + learningLevel.slice(1)}
@@ -234,7 +234,7 @@ ${conversation}
           <button
             type="button"
             onClick={() => {
-              sessionStorage.setItem('syntax_github_token', githubToken);
+              sessionStorage.setItem('ondoLearn_github_token', githubToken);
               setGithubTokenSaved(true);
               setTimeout(() => setGithubTokenSaved(false), 2000);
             }}

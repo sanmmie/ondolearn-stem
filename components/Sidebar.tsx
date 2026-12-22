@@ -194,13 +194,13 @@ export function Sidebar({
           <div className="flex items-center justify-between p-4 border-b border-terminal-border">
             <div className="flex items-center gap-2">
               <Image
-                src="/deltaos-core.svg"
-                alt="Syntax"
+                src="/ondolearn-mark.svg"
+                alt="OndoLearn"
                 width={28}
                 height={28}
                 className="delta-glow"
               />
-              <h2 className="font-mono text-lg text-terminal-accent">Syntax</h2>
+              <h2 className="text-lg font-semibold text-terminal-accent">OndoLearn</h2>
             </div>
             <button
               type="button"

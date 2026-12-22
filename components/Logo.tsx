@@ -11,13 +11,13 @@ export function Logo({ className = '', size = 28 }: LogoProps) {
   return (
     <div className={`flex items-center gap-2 ${className}`}>
       <Image
-        src="/deltaos-core.svg"
-        alt="Syntax"
+        src="/ondolearn-mark.svg"
+        alt="OndoLearn"
         width={size}
         height={size}
-        className="delta-glow"
+        className="rounded-lg"
       />
-      <span className="font-mono text-sm text-terminal-accent">Syntax</span>
+      <span className="text-sm font-semibold text-terminal-accent">OndoLearn</span>
     </div>
   );
 }

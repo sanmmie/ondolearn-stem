@@ -76,7 +76,7 @@ export function ExportPanel({
 
     const conversation = allMessages.map(m => `**${m.role === 'user' ? 'You' : 'Tutor'}:** ${m.text}`).join('\n\n') || '*No conversation yet*';
 
-    return `# Syntax Session Summary
+    return `# OndoLearn STEM Session Summary
 
 **Date:** ${new Date().toLocaleString()}
 **Level:** ${learningLevel.charAt(0).toUpperCase() + learningLevel.slice(1)}
@@ -99,7 +99,7 @@ ${conversation}
 
   const handleExportEmail = useCallback(() => {
     const summary = generateSessionSummary();
-    const subject = encodeURIComponent('Syntax Session Summary');
+    const subject = encodeURIComponent('OndoLearn STEM Session Summary');
     const body = encodeURIComponent(summary);
     const mailtoLink = `mailto:?subject=${subject}&body=${body}`;
     window.location.href = mailtoLink;
@@ -117,7 +117,7 @@ ${conversation}
 
     try {
       const summary = generateSessionSummary();
-      const filename = `syntax-session-${Date.now()}.md`;
+      const filename = `ondolearn-session-${Date.now()}.md`;
       const response = await fetch('/api/gist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

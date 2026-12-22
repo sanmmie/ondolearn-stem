@@ -48,11 +48,6 @@ export function StatusBar({ status, error, sessionId }: StatusBarProps) {
         aria-hidden="true"
       />
       <span className="text-terminal-text">{label}</span>
-      {sessionId && (
-        <span className="text-terminal-muted text-xs">
-          session: {sessionId.slice(0, 12)}...
-        </span>
-      )}
       {error && (
         <span
           className="inline-flex items-center gap-1 text-red-400 text-xs bg-red-500/10 px-2 py-0.5 rounded"

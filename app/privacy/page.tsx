@@ -3,8 +3,8 @@ import { Logo } from '@/components/Logo';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy \u2014 Syntax',
-  description: 'Privacy Policy for Syntax, the voice-based coding tutor.',
+  title: 'Privacy Notice \u2014 OndoLearn STEM Voice Tutor',
+  description: 'Privacy Notice for the OndoLearn STEM Voice Tutor.',
 };
 
 export default function PrivacyPage() {
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
             href="/"
             className="text-sm font-mono text-terminal-muted hover:text-terminal-accent transition-colors px-3 py-1.5 rounded-lg hover:bg-terminal-bg"
           >
-            Back to Syntax
+            Back to OndoLearn
           </Link>
         </div>
       </header>
@@ -36,7 +36,7 @@ export default function PrivacyPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">1. Introduction</h2>
             <p className="text-terminal-muted leading-relaxed">
-              Syntax (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our voice-based coding tutor service (the &ldquo;Service&rdquo;).
+              OndoLearn STEM Voice Tutor (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) is operated for the Ondo State Ministry of Education, Science and Technology by First Vitoson Technologies Int&apos;l Ltd. This Privacy Notice explains how we collect, use, disclose, and safeguard information when minors and other learners use the Service.
             </p>
           </section>
 
@@ -112,7 +112,7 @@ export default function PrivacyPage() {
               <li>Withdraw consent where processing is based on consent</li>
             </ul>
             <p className="text-terminal-muted leading-relaxed mt-2">
-              To exercise these rights, contact us at <a href="mailto:privacy@syntax.app" className="underline hover:text-terminal-accent">privacy@syntax.app</a>.
+              To exercise these rights, contact us at <a href="mailto:privacy@ondolearn.ng" className="underline hover:text-terminal-accent">privacy@ondolearn.ng</a>.
             </p>
           </section>
 
@@ -160,7 +160,7 @@ export default function PrivacyPage() {
               If you have questions about this Privacy Policy or our data practices, please contact us:
             </p>
             <ul className="list-disc list-inside space-y-2 text-terminal-muted leading-relaxed">
-              <li>Email: <a href="mailto:privacy@syntax.app" className="underline hover:text-terminal-accent">privacy@syntax.app</a></li>
+              <li>Email: <a href="mailto:privacy@ondolearn.ng" className="underline hover:text-terminal-accent">privacy@ondolearn.ng</a></li>
               <li>GitHub: <a href="https://github.com/sanmmie/voice-tutor-app" className="underline hover:text-terminal-accent" target="_blank" rel="noopener noreferrer">github.com/sanmmie/voice-tutor-app</a></li>
             </ul>
           </section>
@@ -169,7 +169,7 @@ export default function PrivacyPage() {
 
       <footer className="border-t border-terminal-border bg-terminal-surface/50 py-6">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-terminal-muted">
-          <p>&copy; {new Date().getFullYear()} Syntax. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} OndoLearn. All rights reserved.</p>
         </div>
       </footer>
     </div>

@@ -1,13 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <defs>
-    <linearGradient id="syntaxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6ee7b7"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="6" fill="#0a0a0f"/>
-  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" 
-        font-family="monospace" font-weight="bold" font-size="18" fill="url(#syntaxGrad)">
-    </>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0B2A4A"/>
+  <path d="M14 38c5-10 10 10 15 0s10 10 15 0 6-2 6-2" fill="none" stroke="#2FA8E0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 25h28M32 17v16" fill="none" stroke="#E8B22B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="17" r="4" fill="#E8B22B"/>
 </svg>

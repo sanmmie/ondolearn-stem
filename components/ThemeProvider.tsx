@@ -13,10 +13,10 @@ interface ThemeContextType {
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 function getInitialTheme(): Theme {
-  if (typeof window === 'undefined') return 'dark';
-  const saved = localStorage.getItem('syntax_theme') as Theme | null;
+  if (typeof window === 'undefined') return 'light';
+  const saved = localStorage.getItem('ondoLearn_theme') as Theme | null;
   if (saved) return saved;
-  return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  return 'light';
 }
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
@@ -29,7 +29,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     } else {
       root.classList.remove('light');
     }
-    localStorage.setItem('syntax_theme', theme);
+    localStorage.setItem('ondoLearn_theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

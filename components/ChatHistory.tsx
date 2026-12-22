@@ -154,8 +154,8 @@ export function ChatHistory({
         <div className="flex flex-col h-full">
           <div className="flex items-center justify-between p-4 border-b border-terminal-border">
             <Image
-              src="/deltaos-core.svg"
-              alt="Syntax"
+              src="/ondolearn-mark.svg"
+              alt="OndoLearn"
               width={28}
               height={28}
               className="delta-glow"

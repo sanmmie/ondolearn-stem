@@ -3,8 +3,8 @@ import { Logo } from '@/components/Logo';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service \u2014 Syntax',
-  description: 'Terms of Service for Syntax, the voice-based coding tutor.',
+  title: 'Terms of Use \u2014 OndoLearn STEM Voice Tutor',
+  description: 'Terms of Use for the OndoLearn STEM Voice Tutor.',
 };
 
 export default function TermsPage() {
@@ -17,7 +17,7 @@ export default function TermsPage() {
             href="/"
             className="text-sm font-mono text-terminal-muted hover:text-terminal-accent transition-colors px-3 py-1.5 rounded-lg hover:bg-terminal-bg"
           >
-            Back to Syntax
+            Back to OndoLearn
           </Link>
         </div>
       </header>
@@ -36,21 +36,21 @@ export default function TermsPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">1. Acceptance of Terms</h2>
             <p className="text-terminal-muted leading-relaxed">
-              By accessing and using Syntax (the &ldquo;Service&rdquo;), you agree to be bound by these Terms of Service (&ldquo;Terms&rdquo;). If you disagree with any part of these Terms, you may not use the Service.
+              By accessing and using OndoLearn STEM Voice Tutor (the &ldquo;Service&rdquo;), you agree to be bound by these Terms of Use (&ldquo;Terms&rdquo;). If you disagree with any part of these Terms, you may not use the Service.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">2. Description of Service</h2>
             <p className="text-terminal-muted leading-relaxed">
-              Syntax is a voice-based coding tutor that uses AI to help you learn programming concepts, debug code, solve math problems, and understand technical documentation through natural spoken conversation.
+              OndoLearn is a voice-first STEM tutor for Mathematics, Science, Technology and Engineering in Ondo State secondary schools.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">3. User Accounts</h2>
             <ul className="list-disc list-inside space-y-2 text-terminal-muted leading-relaxed">
-              <li>You may use Syntax as a guest without creating an account. Guest sessions are not persisted.</li>
+              <li>You may use OndoLearn as a guest without creating an account. Guest sessions are not persisted.</li>
               <li>To save conversation history and access personalized features, you must create an account with a valid email address.</li>
               <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
               <li>You must be at least 13 years old to create an account.</li>
@@ -74,7 +74,7 @@ export default function TermsPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">5. Intellectual Property</h2>
             <p className="text-terminal-muted leading-relaxed">
-              The Service and its original content, features, and functionality are owned by Syntax and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.
+              The Service and its original content, features, and functionality are protected by applicable intellectual property laws.
             </p>
             <p className="text-terminal-muted leading-relaxed">
               You retain ownership of any code or content you create while using the Service. By using the Service, you grant us a license to process your inputs solely for the purpose of providing the Service.
@@ -91,7 +91,7 @@ export default function TermsPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">7. Disclaimers</h2>
             <p className="text-terminal-muted leading-relaxed">
-              The Service is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of any kind. Syntax does not guarantee that:
+              The Service is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of any kind. OndoLearn does not guarantee that:
             </p>
             <ul className="list-disc list-inside space-y-2 text-terminal-muted leading-relaxed">
               <li>The Service will be uninterrupted, timely, secure, or error-free</li>
@@ -106,7 +106,7 @@ export default function TermsPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">8. Limitation of Liability</h2>
             <p className="text-terminal-muted leading-relaxed">
-              To the maximum extent permitted by law, Syntax shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, or goodwill arising from your use of the Service.
+              To the maximum extent permitted by law, OndoLearn shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, or goodwill arising from your use of the Service.
             </p>
           </section>
 
@@ -127,14 +127,14 @@ export default function TermsPage() {
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">11. Governing Law</h2>
             <p className="text-terminal-muted leading-relaxed">
-              These Terms shall be governed by and construed in accordance with the laws of the jurisdiction where Syntax operates, without regard to its conflict of law provisions.
+              These Terms shall be governed and construed in accordance with applicable Nigerian law.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="font-mono text-xl font-semibold text-terminal-text">12. Contact</h2>
             <p className="text-terminal-muted leading-relaxed">
-              If you have any questions about these Terms, please contact us at <a href="mailto:legal@syntax.app" className="underline hover:text-terminal-accent">legal@syntax.app</a>.
+              If you have any questions about these Terms, please contact us at <a href="mailto:privacy@ondolearn.ng" className="underline hover:text-terminal-accent">privacy@ondolearn.ng</a>.
             </p>
           </section>
         </article>
@@ -142,7 +142,7 @@ export default function TermsPage() {
 
       <footer className="border-t border-terminal-border bg-terminal-surface/50 py-6">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-terminal-muted">
-          <p>&copy; {new Date().getFullYear()} Syntax. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} OndoLearn. All rights reserved.</p>
         </div>
       </footer>
     </div>

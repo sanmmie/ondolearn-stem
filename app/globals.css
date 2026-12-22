@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 /* ---------- CSS Custom Properties for Theming ---------- */
-:root {
-  /* Dark mode (default) */
+html.dark {
+  /* Optional dark mode */
   --bg-primary: #0a0a0f;
   --bg-secondary: #11111a;
   --bg-tertiary: #1a1a28;
@@ -31,8 +31,8 @@
   --shadow: rgba(0, 0, 0, 0.3);
 }
 
-/* Light mode */
-html.light {
+/* Light mode (default) */
+:root {
   --bg-primary: #f8fafc;
   --bg-secondary: #ffffff;
   --bg-tertiary: #f1f5f9;
@@ -139,7 +139,7 @@ body {
   background: var(--scrollbar-thumb-hover);
 }
 
-/* ---------- DeltaOS Core logo glow ----------
+/* ---------- Brand/logo presentation ----------
    FIXED: the previous values hardcoded Tailwind blue-500 (rgba(59,130,246)),
    which clashed with the mint-green terminal accent (#6ee7b7). The glow now
    uses the terminal accent so the logo reads as part of the UI. */

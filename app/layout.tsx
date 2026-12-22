@@ -6,24 +6,24 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#0a0a0f',
+  themeColor: '#0B2A4A',
 };
 
 export const metadata: Metadata = {
-  title: 'Syntax — learn to code, out loud',
-  description: 'A voice-based coding tutor. Speak naturally, learn by voice. Upload images/PDFs, select your level, and export sessions.',
+  title: 'OndoLearn STEM Voice Tutor',
+  description: 'A voice-first STEM tutor for Ondo State secondary schools.',
   openGraph: {
-    title: 'Syntax — learn to code, out loud',
-    description: 'A voice-based coding tutor. Speak naturally, learn by voice.',
+    title: 'OndoLearn STEM Voice Tutor',
+    description: 'Speak. Understand. Master STEM.',
     type: 'website',
   },
   other: {
     'color-scheme': 'dark light',
   },
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
-    apple: '/favicon.svg',
+    icon: '/ondolearn-mark.svg',
+    shortcut: '/ondolearn-mark.svg',
+    apple: '/ondolearn-mark.svg',
   },
   manifest: '/manifest.json',
 };
@@ -34,13 +34,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en-NG" suppressHydrationWarning>
       <head>
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
-        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0B2A4A" />
       </head>
-      <body className="bg-terminal-bg text-terminal-text antialiased font-mono">
+      <body className="bg-terminal-bg text-terminal-text antialiased font-sans">
         {/* Skip-to-content link for keyboard users (WCAG 2.4.1). */}
         <a href="#main-content" className="skip-link">
           Skip to main content

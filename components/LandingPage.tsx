@@ -11,12 +11,11 @@ interface LandingPageProps {
 }
 
 const EXAMPLE_PROMPTS = [
-  'Explain how recursion works in Python',
-  'Help me debug this JavaScript code',
-  'What is a binary search tree?',
-  'Calculate compound interest formula',
-  'Show me a React useEffect example',
-  'Explain Big O notation',
+  'Solve a quadratic equation',
+  'Explain photosynthesis',
+  'Balance a chemical equation',
+  'Explain a for loop',
+  'Newton\'s second law',
 ];
 
 function SparklesIcon({ className = 'h-5 w-5' }: { className?: string }) {
@@ -91,17 +90,16 @@ export function LandingPage({ onGuestSession, onAuthenticated }: LandingPageProp
               <Logo size={56} />
             </div>
             <h1 className="text-5xl sm:text-6xl font-mono font-bold text-terminal-accent tracking-tight">
-              Syntax
+              OndoLearn
             </h1>
             <p className="text-xl sm:text-2xl text-terminal-muted font-mono max-w-2xl mx-auto">
-              learn to code, out loud
+              STEM Voice Tutor
             </p>
           </div>
 
           {/* Description */}
           <p className="text-base sm:text-lg text-terminal-muted max-w-2xl mx-auto leading-relaxed">
-            A voice-based coding tutor. Speak naturally, get spoken explanations. 
-            Upload images or PDFs, choose your learning level, and export sessions.
+            Speak. Understand. Master STEM. An AI voice companion for Mathematics, Science, Technology and Engineering — built for Ondo State secondary schools.
           </p>
 
           {/* Primary CTA - Start Voice Session (Guest) */}
@@ -112,11 +110,11 @@ export function LandingPage({ onGuestSession, onAuthenticated }: LandingPageProp
               className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-xl bg-terminal-accent text-terminal-bg font-mono text-lg font-semibold hover:bg-terminal-accentDim transition-colors focus-visible:ring-2 focus-visible:ring-terminal-accent focus-visible:ring-offset-2 focus-visible:ring-offset-terminal-bg w-full sm:w-auto"
             >
               <SparklesIcon className="h-6 w-6" />
-              <span>Start Voice Session</span>
+              <span>Start learning free</span>
               <ArrowRightIcon className="h-5 w-5" />
             </button>
             <p className="text-sm text-terminal-muted">
-              No account needed — start instantly as a guest
+              No account needed — try OndoLearn as a guest
             </p>
           </div>
 
@@ -134,7 +132,7 @@ export function LandingPage({ onGuestSession, onAuthenticated }: LandingPageProp
                 </svg>
               }
               title="Document Understanding"
-              desc="Upload screenshots, code snippets, or PDFs — the tutor reads and explains them"
+              desc="Upload diagrams, images or PDFs — the tutor reads and explains them"
             />
             <FeatureCard 
               icon={
@@ -143,7 +141,7 @@ export function LandingPage({ onGuestSession, onAuthenticated }: LandingPageProp
                 </svg>
               }
               title="Adaptive Learning"
-              desc="Choose your level (Entry to Advanced) and path (Python, Web, Algorithms, Math)"
+              desc="Explore Mathematics, Science, Technology and Engineering"
             />
           </div>
 
@@ -169,7 +167,8 @@ export function LandingPage({ onGuestSession, onAuthenticated }: LandingPageProp
       {/* Footer */}
       <footer className="border-t border-terminal-border bg-terminal-surface/50 py-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-terminal-muted">
-          <p>By continuing, you agree to our <a href="/terms" className="underline hover:text-terminal-accent">Terms</a> and <a href="/privacy" className="underline hover:text-terminal-accent">Privacy Policy</a>.</p>
+          <p>Powered by First Vitoson Technologies Int&apos;l Ltd. for the Ondo State Ministry of Education, Science and Technology</p>
+          <p className="mt-2"><a href="/terms" className="underline hover:text-terminal-accent">Terms</a> · <a href="/privacy" className="underline hover:text-terminal-accent">Privacy Notice</a></p>
         </div>
       </footer>
 

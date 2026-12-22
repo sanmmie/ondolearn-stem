@@ -43,13 +43,13 @@ export function VoiceTutor() {
   const [showSignInModal, setShowSignInModal] = useState(false);
   const [learningLevel, setLearningLevel] = useState<'entry' | 'basic' | 'intermediate' | 'advanced'>(() => {
     if (typeof window !== 'undefined') {
-      return (localStorage.getItem('syntax_learning_level') as 'entry' | 'basic' | 'intermediate' | 'advanced') || 'basic';
+      return (localStorage.getItem('ondoLearn_learning_level') as 'entry' | 'basic' | 'intermediate' | 'advanced') || 'basic';
     }
     return 'basic';
   });
   const [learningPath, setLearningPath] = useState<'python' | 'web' | 'algorithms' | 'math' | 'general'>(() => {
     if (typeof window !== 'undefined') {
-      return (localStorage.getItem('syntax_learning_path') as 'python' | 'web' | 'algorithms' | 'math' | 'general') || 'general';
+      return (localStorage.getItem('ondoLearn_learning_path') as 'python' | 'web' | 'algorithms' | 'math' | 'general') || 'general';
     }
     return 'general';
   });
@@ -370,7 +370,7 @@ export function VoiceTutor() {
         <header className="flex items-center justify-between gap-3 p-3 sm:p-4 border-b border-terminal-border bg-terminal-surface/50 sticky top-0 z-10">
           <div className="flex items-center gap-2 min-w-0">
             <Logo size={32} />
-            <span className="text-xs text-terminal-muted hidden sm:inline">learn to code, out loud</span>
+            <span className="text-xs text-terminal-muted hidden sm:inline">OndoLearn STEM Voice Tutor</span>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
             {user && (
@@ -396,6 +396,30 @@ export function VoiceTutor() {
             </button>
           </div>
         </header>
+
+        <nav className="flex gap-2 overflow-x-auto px-3 py-2 border-b border-terminal-border bg-terminal-surface/30" aria-label="STEM subject">
+          {[
+            ['Mathematics', 'math'],
+            ['Physics', 'general'],
+            ['Chemistry', 'general'],
+            ['Biology', 'general'],
+            ['Computing', 'python'],
+            ['Engineering', 'algorithms'],
+          ].map(([label, path]) => {
+            const active = learningPath === path;
+            return (
+              <button
+                key={label}
+                type="button"
+                onClick={() => handlePathChange(path as 'python' | 'web' | 'algorithms' | 'math' | 'general')}
+                aria-pressed={active}
+                className={`min-h-11 whitespace-nowrap rounded-full border px-4 py-2 text-sm ${active ? 'border-terminal-accent bg-terminal-accent text-terminal-bg' : 'border-terminal-border text-terminal-muted hover:border-terminal-accent'}`}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </nav>
 
         {/* Main Content Area */}
         <div className="flex-1 flex flex-col overflow-hidden p-3 sm:p-4 space-y-4 min-h-0">
@@ -435,7 +459,7 @@ export function VoiceTutor() {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                       </svg>
                     </div>
-                    <p className="text-center max-w-xs">No conversation yet — start speaking or type a message!</p>
+                    <p className="text-center max-w-xs">Ask a STEM question — try “Explain photosynthesis” or “Solve a quadratic equation”.</p>
                   </div>
                 ) : (
                   <>

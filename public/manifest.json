@@ -1,29 +1,17 @@
 {
-  "name": "Syntax — Learn to Code, Out Loud",
-  "short_name": "Syntax",
-  "description": "A voice-first tutor for coding, web design, and mathematics. Speak naturally, learn by voice, upload images or PDFs, and export your sessions.",
+  "name": "OndoLearn STEM Voice Tutor",
+  "short_name": "OndoLearn",
+  "description": "A voice-first STEM tutor for Ondo State secondary schools.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0A0F0D",
-  "theme_color": "#00D9A3",
+  "background_color": "#F3F7FB",
+  "theme_color": "#0B2A4A",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "/ondolearn-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
       "purpose": "any maskable"
     }
   ],
