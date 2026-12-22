@@ -81,4 +81,27 @@
 
 	<script src="js/snippet.js"></script>
 </body>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyARcheyTvwzOrBY3hzeMZ7fAHvdvqSBjYI",
+    authDomain: "ondolearn-stem.firebaseapp.com",
+    projectId: "ondolearn-stem",
+    storageBucket: "ondolearn-stem.firebasestorage.app",
+    messagingSenderId: "142213941631",
+    appId: "1:142213941631:web:3afa8d99acb9dbc7fbb24a",
+    measurementId: "G-PJDX3HJ9R0"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
 </html>
